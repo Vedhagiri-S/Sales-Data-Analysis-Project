@@ -38,6 +38,10 @@ This project analyzes sales data using Excel, MySQL, and Power BI to identify sa
 * SalesData.sql
 * Sales Performance Dashboard.pbix
 * Power BI Sales Dashboard.png
+  
+## Dashboard Preview
+
+![Power BI Dashboard](Power BI Sales Dashboard.png)
 
 ## 👨‍💻 Author
 
