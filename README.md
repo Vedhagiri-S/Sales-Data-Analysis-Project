@@ -1,2 +1,45 @@
-# Sales-Data-Analysis-Project
-Sales Data Analysis Project using Excel, Power Query, MySQL and Power BI.
+# Sales Data Analysis Project
+
+## 📌 Project Overview
+
+This project analyzes sales data using Excel, MySQL, and Power BI to identify sales trends, profit performance, and business insights.
+
+## 🛠 Tools Used
+
+* Microsoft Excel
+* Power Query
+* MySQL
+* Power BI
+
+## 📊 Dashboard Features
+
+* KPI Cards (Sales, Profit, Orders, Average Sales)
+* Sales by City
+* Sales by Category
+* Monthly Sales Trend
+* Profit Analysis
+* Interactive Slicers
+
+## 💻 SQL Concepts Used
+
+* SELECT
+* WHERE
+* ORDER BY
+* GROUP BY
+* HAVING
+* JOINS
+* Subqueries
+* Views
+* Stored Procedures
+
+## 📁 Files Included
+
+* SalesData.xlsx
+* SalesData.sql
+* Sales Performance Dashboard.pbix
+* Power BI Sales Dashboard.png
+
+## 👨‍💻 Author
+
+Vedhagiri S
+
