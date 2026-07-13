@@ -41,7 +41,7 @@ This project analyzes sales data using Excel, MySQL, and Power BI to identify sa
   
 ## Dashboard Preview
 
-![Power BI Dashboard](Power BI Sales Dashboard.png)
+![Power BI Dashboard](./Power%20BI%20Sales%20Dashboard.png)
 
 ## 👨‍💻 Author
 
