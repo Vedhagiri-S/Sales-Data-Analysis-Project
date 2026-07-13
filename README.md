@@ -43,6 +43,19 @@ This project analyzes sales data using Excel, MySQL, and Power BI to identify sa
 
 ![Power BI Dashboard](./Power%20BI%20Sales%20Dashboard.png)
 
+## Skills Used
+
+- Microsoft Excel
+- Power Query
+- MySQL
+- SQL Joins
+- SQL Subqueries
+- Views
+- Stored Procedures
+- Power BI
+- DAX
+- Data Visualization
+
 ## 👨‍💻 Author
 
 Vedhagiri S
